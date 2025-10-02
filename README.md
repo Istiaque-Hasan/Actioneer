@@ -1,6 +1,6 @@
 # Actioneer Application - Backend
 
-This is the backend API for the To-Do List application built with Laravel. It provides RESTful endpoints for task management and user authentication.
+This is the backend API for the Actioneer application built with Laravel. It provides RESTful endpoints for task management and user authentication.
 
 ## Prerequisites
 
